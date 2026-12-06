@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Pencatatan Penjualan dan Keuangan Warung Gultik Nusantara",
+  "description": "Aplikasi pencatatan penjualan harian, pemasukan lain, dan pengeluaran operasional untuk Warung Gultik Nusantara dengan antarmuka tombol besar yang mudah digunakan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
